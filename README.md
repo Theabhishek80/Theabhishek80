@@ -54,4 +54,35 @@ I'm Abhishek, an aspiring Software Engineer passionate about backend development
 </div>
 
 
+<h2 align="center">🐍 My Contribution Snake</h2>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Theabhishek80/Theabhishek80/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Theabhishek80/Theabhishek80/output/github-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Theabhishek80/Theabhishek80/output/github-snake.svg">
+  </picture>
+</div>
+
+
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<div align="center">
+
+<h3>🌾 KisanDirect</h3>
+
+<p>
+  A live farmer-to-consumer marketplace
+  connecting farmers directly with consumers.
+</p>
+
+<a href="https://kisandirect.online">
+  <img src="https://img.shields.io/badge/🌐_Visit_Live_Website-00C9A7?style=for-the-badge" />
+</a>
+
+</div>
+
+
+
 
