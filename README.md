@@ -114,6 +114,22 @@ I'm Abhishek, an aspiring Software Engineer passionate about backend development
 </div>
 
 
+<h2 align="center">🎯 Currently Working On</h2>
+
+<div align="center">
+
+📚 Strengthening Java and DSA fundamentals.
+
+⚙️ Learning Spring Boot and REST API development.
+
+🧠 Improving problem-solving skills.
+
+🚀 Building real-world backend projects.
+
+</div>
+
+
+
 
 
 
